@@ -1,11 +1,9 @@
 <h1 align="center">Hi 👋, I'm Utkarsh Bajpai</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<h3 align="center">A passionate backend developer from India</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=utkarshb1209&label=Profile%20views&color=0e75b6&style=flat" alt="utkarshb1209" /> </p>
 
-- 🔭 I’m currently working on **Front-End projects.**
-
-- 🌱 I’m currently learning **React JS, Redux and other Front-End technologies**
+- 🔭 I’m currently working on **Back-End + AI projects.**
 
 - 👨‍💻 All of my projects are available at [https://github.com/utkarshb1209](https://github.com/utkarshb1209)
 
